@@ -1,6 +1,6 @@
 # Course: SWE 270P - Engineering AI Software Systems
 # Assignment: Final Project - AI Coder (Multi-Agent System with MCP)
-# Group 6 Members & Student IDs:
+# Group 9 Members & Student IDs:
 #   - Yunzhe Xu (22843688)
 #   - Bo Huang (96107407)
 #   - Zili Feng (72651233)
