@@ -71,7 +71,7 @@ def call_gemini_resilient(
 
     Parameters:
         client (genai.Client): Initialized Google GenAI client.
-        model_id (str): Gemini model ID (e.g., 'gemini-2.5-flash-lite').
+        model_id (str): Gemini model ID (e.g., 'gemini-3.5-flash-lite').
         prompt (str): Input prompt string.
         agent_name (str): Name of the calling agent for usage attribution.
         purpose (str): Description of the LLM step.
@@ -372,7 +372,7 @@ class MultiAgentOrchestrator:
     over a live MCP stdio connection to `mcp_server.py`.
     """
 
-    def __init__(self, api_key: str, model_id: str = "gemini-2.5-flash-lite", workspace_dir: str = "generated_output"):
+    def __init__(self, api_key: str, model_id: str = "gemini-3.5-flash-lite", workspace_dir: str = "generated_output"):
         """
         Initializes the Gemini client, usage tracker, and workspace directory.
         """
