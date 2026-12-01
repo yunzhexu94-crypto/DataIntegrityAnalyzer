@@ -53,3 +53,12 @@ python app.py
 ```
 
 Or open `SWE270P_Final_Project.ipynb` in Google Colab, add `GEMINI_API_KEY` to Colab Secrets, and run all cells to launch the public Gradio link.
+
+
+## 4. Functional Requirements (*Data Integrity Analyzer*)
+
+- **Multi-Source Data Ingestion**: Load tabular data from UTF-8 CSV files, lists of dictionaries, and `pandas.DataFrame` objects, with input and DataFrame validation.
+- **Completeness Analysis**: Evaluate missing/null values, `NaN`, empty strings, and whitespace-only cells per column and across the dataset, reporting missing counts, completeness percentages, and overall completeness score.
+- **Consistency Analysis**: Detect duplicate rows and mixed Python data types within columns, reporting type conflicts and consistency score.
+- **Accuracy Analysis**: Detect numeric outliers (via IQR or Z-score) and check user-defined numeric boundary constraints.
+- **Validity & Schema Checking**: Validate values against user-defined schema rules (expected types, regex patterns, allowed enum values without `bool`/`int` coercion issues, and date formats).
