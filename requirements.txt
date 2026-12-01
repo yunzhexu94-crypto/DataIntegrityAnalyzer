@@ -1,0 +1,6 @@
+mcp>=1.2.0
+google-genai>=1.50.0
+gradio>=4.44.0
+pydantic>=2.0.0
+pytest>=8.0.0
+pandas>=2.0.0
